@@ -39,3 +39,11 @@ http://127.0.0.1:5173/
 ```
 
 详细步骤见 `MVP_FRONTEND_LAUNCH.md`。
+
+如果需要中国境内更稳定访问，可以增加国内托管版本：
+
+```text
+生产前端 -> GitHub 创建代码库 -> Vercel 生产网站链接 -> 国内静态托管发布
+```
+
+详细步骤见 `DOMESTIC_HOSTING.md`。

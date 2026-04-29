@@ -30,6 +30,15 @@ http://127.0.0.1:5173/
 
 家族成员、分支、活动、纪念日等数据集中在 `app.js` 中维护。
 
+## Vercel 部署
+
+这是一个静态站点，Vercel 导入 GitHub 仓库后无需构建命令。
+
+- Framework Preset: Other
+- Build Command: 留空
+- Output Directory: 留空
+- Install Command: 留空
+
 ## MVP 上线流程
 
 当前项目采用固定 MVP 上线流程：

@@ -297,6 +297,14 @@ document.querySelector(".nav-toggle").addEventListener("click", (event) => {
   event.currentTarget.setAttribute("aria-expanded", nav.classList.contains("open"));
 });
 
+document.querySelector(".nav-links").addEventListener("click", (event) => {
+  if (!event.target.matches("a")) return;
+  const nav = document.querySelector(".nav-links");
+  const toggle = document.querySelector(".nav-toggle");
+  nav.classList.remove("open");
+  toggle.setAttribute("aria-expanded", "false");
+});
+
 document.querySelector("#shufflePhotos").addEventListener("click", () => {
   photos.push(photos.shift());
   renderGallery();

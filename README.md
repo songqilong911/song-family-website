@@ -35,7 +35,7 @@ http://127.0.0.1:5173/
 当前项目采用固定 MVP 上线流程：
 
 ```text
-生产前端 -> GitHub 创建代码库 -> Vercel 生产网站链接
+生产前端 UI -> GitHub 创建代码库 -> Vercel 生产网站链接
 ```
 
 详细步骤见 `MVP_FRONTEND_LAUNCH.md`。

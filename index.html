@@ -3,6 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="宋氏家族记忆馆，记录家族成员、分支定位、族谱、相册、故事、活动和纪念日。"
+    />
     <title>宋氏家族记忆馆</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -42,6 +46,11 @@
             <a class="primary-button" href="#tree">查看族谱</a>
             <a class="ghost-button" href="#gallery">浏览相册</a>
           </div>
+          <div class="hero-facts" aria-label="家族概览">
+            <span>四地分支</span>
+            <span>三代同录</span>
+            <span>影像归档</span>
+          </div>
         </div>
       </section>
 
@@ -62,6 +71,16 @@
           <strong>1968</strong>
           <span>最早影像年份</span>
         </div>
+      </section>
+
+      <section class="motto-band" aria-label="家族定位">
+        <div>
+          <p class="eyebrow">Family Positioning</p>
+          <h2>以族谱为脉络，以影像为记忆，以聚会为连接。</h2>
+        </div>
+        <p>
+          这个网站的定位不是冷冰冰的资料库，而是宋氏家族共同维护的线上家屋：长辈的故事有出处，晚辈的名字有位置，分散各地的亲人有一条稳定的联系线。
+        </p>
       </section>
 
       <section class="section-shell" id="members">
@@ -89,10 +108,24 @@
         <div class="section-shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Branches & Places</p>
-              <h2>分支定位</h2>
+            <p class="eyebrow">Branches & Places</p>
+            <h2>分支定位</h2>
+          </div>
+            <p class="section-note">按家族分支记录祖籍、常住城市、联络人、成员规模和负责事务。</p>
+          </div>
+          <div class="branch-map" aria-label="家族分布概览">
+            <div class="map-copy">
+              <strong>祖籍福建福州</strong>
+              <span>主要分布：福州、杭州、上海、深圳、成都、厦门、南京、新加坡</span>
             </div>
-            <p class="section-note">按家族分支记录祖籍、常住城市、联络人和成员规模。</p>
+            <div class="map-points">
+              <span style="--x: 64%; --y: 66%">福州</span>
+              <span style="--x: 70%; --y: 54%">杭州</span>
+              <span style="--x: 76%; --y: 52%">上海</span>
+              <span style="--x: 58%; --y: 76%">深圳</span>
+              <span style="--x: 42%; --y: 60%">成都</span>
+              <span style="--x: 66%; --y: 72%">厦门</span>
+            </div>
           </div>
           <div class="branch-grid" id="branchGrid"></div>
         </div>

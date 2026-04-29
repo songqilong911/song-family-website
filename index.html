@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>宋氏家族记忆馆</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="返回首页">
+        <span class="brand-mark">宋</span>
+        <span>
+          <strong>宋氏家族记忆馆</strong>
+          <small>Family Archive</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#members">成员</a>
+        <a href="#branches">分支</a>
+        <a href="#tree">族谱</a>
+        <a href="#gallery">相册</a>
+        <a href="#stories">故事</a>
+        <a href="#events">活动</a>
+        <a href="#calendar">纪念日</a>
+        <a href="#notice">公告</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <img src="assets/family-hero.png" alt="家族相册与旧照片" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">家风有源，记忆有处安放</p>
+          <h1>宋氏家族记忆馆</h1>
+          <p>
+            收录成员信息、家族故事、珍贵影像与重要日子，让分散各地的亲人仍能在同一处相聚。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#tree">查看族谱</a>
+            <a class="ghost-button" href="#gallery">浏览相册</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="overview-band">
+        <div class="stat">
+          <strong id="memberCount">0</strong>
+          <span>已收录成员</span>
+        </div>
+        <div class="stat">
+          <strong id="branchCount">0</strong>
+          <span>家族分支</span>
+        </div>
+        <div class="stat">
+          <strong>12</strong>
+          <span>重要纪念日</span>
+        </div>
+        <div class="stat">
+          <strong>1968</strong>
+          <span>最早影像年份</span>
+        </div>
+      </section>
+
+      <section class="section-shell" id="members">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Family Members</p>
+            <h2>家族成员</h2>
+          </div>
+          <label class="search-box">
+            <span>搜索</span>
+            <input id="memberSearch" type="search" placeholder="姓名、辈分、城市" />
+          </label>
+        </div>
+        <div class="filter-row" aria-label="成员筛选">
+          <button class="chip active" type="button" data-filter="全部">全部</button>
+          <button class="chip" type="button" data-filter="长房">长房</button>
+          <button class="chip" type="button" data-filter="二房">二房</button>
+          <button class="chip" type="button" data-filter="三房">三房</button>
+          <button class="chip" type="button" data-filter="海外">海外</button>
+        </div>
+        <div class="member-grid" id="memberGrid"></div>
+      </section>
+
+      <section class="full-band light" id="branches">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Branches & Places</p>
+              <h2>分支定位</h2>
+            </div>
+            <p class="section-note">按家族分支记录祖籍、常住城市、联络人和成员规模。</p>
+          </div>
+          <div class="branch-grid" id="branchGrid"></div>
+        </div>
+      </section>
+
+      <section class="full-band" id="tree">
+        <div class="section-shell compact">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Family Tree</p>
+              <h2>族谱关系</h2>
+            </div>
+            <button class="outline-button" id="expandTree" type="button">展开全部</button>
+          </div>
+          <div class="tree-board" id="treeBoard"></div>
+        </div>
+      </section>
+
+      <section class="section-shell" id="gallery">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Photo Album</p>
+            <h2>家族相册</h2>
+          </div>
+          <button class="outline-button" type="button" id="shufflePhotos">换一组</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section class="section-shell two-column" id="stories">
+        <div>
+          <p class="eyebrow">Family Stories</p>
+          <h2>家族故事</h2>
+          <p class="section-copy">
+            这里可以放长辈口述、迁徙经历、创业故事、家训家风。第一版先用静态数据展示，之后可接入投稿和审核。
+          </p>
+        </div>
+        <div class="story-list" id="storyList"></div>
+      </section>
+
+      <section class="full-band light" id="events">
+        <div class="section-shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Gatherings</p>
+              <h2>家族活动</h2>
+            </div>
+          </div>
+          <div class="event-timeline" id="eventTimeline"></div>
+        </div>
+      </section>
+
+      <section class="section-shell two-column" id="calendar">
+        <div>
+          <p class="eyebrow">Calendar</p>
+          <h2>纪念日</h2>
+          <p class="section-copy">
+            支持生日、忌日、婚礼纪念日、祭祖日等记录。没有后端时可以直接在前端数据里维护。
+          </p>
+        </div>
+        <div class="date-list" id="dateList"></div>
+      </section>
+
+      <section class="notice-band" id="notice">
+        <div class="notice-content">
+          <p class="eyebrow">Notice</p>
+          <h2>公告栏</h2>
+          <p>2026 年清明家族聚会暂定于 4 月第一个周末举行，请各支系负责人在活动前两周确认出席人数。</p>
+        </div>
+        <a class="primary-button" href="mailto:family@example.com">联系管理员</a>
+      </section>
+    </main>
+
+    <dialog class="member-dialog" id="memberDialog">
+      <button class="dialog-close" type="button" aria-label="关闭">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <footer class="site-footer">
+      <p>宋氏家族记忆馆 · 静态网站样板</p>
+      <p>资料由家族成员共同维护</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
